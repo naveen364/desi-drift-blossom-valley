@@ -1,0 +1,76 @@
+Desi Drift: Blossom Valley - Play Store Listing
+===============================================
+Package: com.pandit.desidrift
+Category: Racing
+Content rating: Everyone - mild cartoon violence (takedowns, no blood)
+Price: Free to play, optional in-app purchases (Chai Tokens, Season Pass)
+
+TITLE (EN, max 30 chars)
+Desi Drift: Blossom Valley
+
+TITLE (HI)
+देसी ड्रिफ्ट: ब्लॉसम वैली
+
+SHORT DESCRIPTION (EN, max 80 chars)
+Race meme heroes through a cherry-blossom Himalayan valley. Drift, nitro, takedowns!
+
+SHORT DESCRIPTION (HI)
+चेरी ब्लॉसम हिमालयी घाटी में मीम हीरोज़ के साथ रेस करें। ड्रिफ्ट, नाइट्रो, टेकडाउन!
+
+LONG DESCRIPTION (EN)
+Desi Drift: Blossom Valley is a fast, forgiving arcade racer for mobile.
+
+RACE THROUGH THE VALLEY
+Six tracks across a misty Himalayan valley: Blossom Avenue Sprint, Hairpin Heaven,
+Monastery Loop, Cliffside Waterfall, Tea Garden Circuit and Neon Bazaar Night.
+Shortcuts, nitro pads, stunt ramps and falling cherry-blossom petals.
+
+MEME HEROES
+Play as Chai Chacha, Sharmaji ka Beta, Jugaad Bhaiya, Drama Aunty, Pehelwan Pappu,
+WFH Techie and Reel Queen - each with a unique passive ability and catchphrase.
+Unlock Sheru, the street-dog mascot.
+
+DRIFT, NITRO, TAKEDOWN
+Fill your Nitro Gas tank by drifting, near-misses and takedowns. Land a Perfect Burn
+for a bigger boost, or fill the tank for a full Dhamaka shockwave.
+
+12 FICTIONAL CARS
+From the Blossom Hatch tuner to a hypercar, a rally car, a muscle car, an auto-rickshaw
+racer and a Thar-style off-roader. Upgrade stars, truck-art liveries, paint, wraps,
+rims, decals and neon in the garage.
+
+FREE TO PLAY, FAIR BY DESIGN
+No pay-to-win. Earn Rupee Coins and blueprints by racing. Chai Tokens are optional
+and never required to finish the career.
+
+Made for mid-range phones: 60 FPS mode, 30 FPS low mode, and under 150 MB base download.
+
+LONG DESCRIPTION (HI)
+देसी ड्रिफ्ट: ब्लॉसम वैली एक तेज़ और आसान आर्केड रेसर है।
+
+घाटी में रेस करें
+हिमालयी घाटी के छह ट्रैक: ब्लॉसम एवेन्यू स्प्रिंट, हेयरपिन हेवन, मठ लूप,
+क्लिफसाइड वॉटरफॉल, टी गार्डन सर्किट और नियॉन बाज़ार नाइट।
+
+मीम हीरो
+चाय चाचा, शर्माजी का बेटा, जुगाड़ भैया, ड्रामा आंटी, पहलवान पप्पू,
+WFH टेकी और रील क्वीन के रूप में खेलें। शेरू को अनलॉक करें।
+
+ड्रिफ्ट, नाइट्रो, टेकडाउन
+ड्रिफ्ट और टेकडाउन से नाइट्रो गैस भरें। परफेक्ट बर्न से बड़ा बूस्ट पाएं।
+
+12 काल्पनिक कारें
+हैचबैक ट्यूनर से लेकर हाइपरकार, रैली कार, ऑटो-रिक्शा रेसर और ऑफ-रोडर तक।
+
+फ्री टू प्ले, फेयर डिज़ाइन
+पे-टू-विन नहीं। रेस करके कॉइन और ब्लूप्रिंट कमाएं।
+
+KEYWORDS (EN)
+arcade racing, drift racing, indian racing game, nitro racing, cherry blossom,
+himalaya racing, funny racing game, car game, desi game, offline racing
+
+KEYWORDS (HI)
+रेसिंग गेम, कार गेम, देसी गेम, ड्रिफ्ट गेम, ऑफलाइन रेसिंग
+
+PRIVACY
+No personal data collected in v1.0. Analytics are anonymous and opt-out in Settings.
