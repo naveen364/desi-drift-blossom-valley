@@ -1,0 +1,20 @@
+{
+  "carId": "classic_nawab_01",
+  "displayName": "Nawab Classic",
+  "carClass": "A",
+  "description": "Vintage Ambassador-style saloon with chrome, cream leather and a chauffeur's calm. Old, heavy, deceptively quick.",
+  "topSpeedKmh": 250,
+  "acceleration": 7.5,
+  "handling": 7.0,
+  "nitroPower": 7.0,
+  "nitroCapacity": 120,
+  "priceCoins": 120000,
+  "priceTokens": 20,
+  "blueprintCost": 30,
+  "unlockLevel": 8,
+  "bodyColorHex": "#E6D9B3",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
