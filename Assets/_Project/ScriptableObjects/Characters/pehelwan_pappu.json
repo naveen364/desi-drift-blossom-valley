@@ -1,0 +1,15 @@
+{
+  "characterId": "pehelwan_pappu",
+  "displayName": "Pehelwan Pappu",
+  "catchphrase": "Dum hai toh takkar lo!",
+  "passiveAbilityId": "strong_takedown",
+  "passiveDescription": "Strong Takedowns: takedowns hit 50% harder and give 50% more score and nitro.",
+  "bio": "Gym bro. Protein shake in the cup holder, dumbbells in the boot. Ramming rivals is his cardio.",
+  "unlockCostCoins": 30000,
+  "shardCost": 25,
+  "isSecretUnlock": false,
+  "prefab": "",
+  "icon": "",
+  "portrait": "",
+  "voiceLine": ""
+}
