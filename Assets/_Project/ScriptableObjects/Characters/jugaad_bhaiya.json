@@ -1,0 +1,15 @@
+{
+  "characterId": "jugaad_bhaiya",
+  "displayName": "Jugaad Bhaiya",
+  "catchphrase": "Spanner hai toh solution hai!",
+  "passiveAbilityId": "crash_shield",
+  "passiveDescription": "Crash Shield: one crash per race is completely absorbed. The shield then needs a race to recharge.",
+  "bio": "Neighbourhood mechanic. Can fix anything with a spanner, tape and confidence. His cars should not work, but they do.",
+  "unlockCostCoins": 20000,
+  "shardCost": 20,
+  "isSecretUnlock": false,
+  "prefab": "",
+  "icon": "",
+  "portrait": "",
+  "voiceLine": ""
+}
