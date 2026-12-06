@@ -1,0 +1,20 @@
+{
+  "carId": "pickup_truckart_01",
+  "displayName": "Truck-Art Pickup",
+  "carClass": "B",
+  "description": "Pickup truck covered in hand-painted truck art: peacocks, flowers and 'Horn OK Please'. Heavy, proud, fast.",
+  "topSpeedKmh": 228,
+  "acceleration": 7.0,
+  "handling": 6.0,
+  "nitroPower": 6.0,
+  "nitroCapacity": 110,
+  "priceCoins": 60000,
+  "priceTokens": 0,
+  "blueprintCost": 20,
+  "unlockLevel": 6,
+  "bodyColorHex": "#F28C0D",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
