@@ -1,0 +1,20 @@
+{
+  "carId": "city_spark_01",
+  "displayName": "Bijli Spark",
+  "carClass": "D",
+  "description": "Silent electric city car. Instant torque off the line, gentle top speed, sips nitro like chai.",
+  "topSpeedKmh": 175,
+  "acceleration": 7.0,
+  "handling": 6.5,
+  "nitroPower": 4.5,
+  "nitroCapacity": 90,
+  "priceCoins": 12000,
+  "priceTokens": 0,
+  "blueprintCost": 10,
+  "unlockLevel": 2,
+  "bodyColorHex": "#33BFD9",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
