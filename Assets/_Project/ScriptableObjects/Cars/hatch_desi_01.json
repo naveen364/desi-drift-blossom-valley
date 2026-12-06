@@ -1,0 +1,20 @@
+{
+  "carId": "hatch_desi_01",
+  "displayName": "Blossom Hatch",
+  "carClass": "D",
+  "description": "Cheerful hatchback tuner with cherry-blossom decals. The starter car every valley racer learns on.",
+  "topSpeedKmh": 182,
+  "acceleration": 5.5,
+  "handling": 6.0,
+  "nitroPower": 5.0,
+  "nitroCapacity": 100,
+  "priceCoins": 0,
+  "priceTokens": 0,
+  "blueprintCost": 0,
+  "unlockLevel": 1,
+  "bodyColorHex": "#F2738C",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
