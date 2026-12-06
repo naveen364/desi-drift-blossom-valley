@@ -1,0 +1,20 @@
+{
+  "carId": "scooter_rocket_01",
+  "displayName": "Scooter Rocket",
+  "carClass": "B",
+  "description": "A humble scooter with a rocket strapped underneath. Absurd acceleration, kart-like handling, tiny fuel tank of dignity.",
+  "topSpeedKmh": 215,
+  "acceleration": 8.5,
+  "handling": 8.0,
+  "nitroPower": 7.5,
+  "nitroCapacity": 100,
+  "priceCoins": 65000,
+  "priceTokens": 10,
+  "blueprintCost": 20,
+  "unlockLevel": 6,
+  "bodyColorHex": "#8CD940",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
