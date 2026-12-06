@@ -1,0 +1,15 @@
+{
+  "characterId": "wfh_techie",
+  "displayName": "WFH Techie",
+  "catchphrase": "Deploy ho gaya, ab race karte hain!",
+  "passiveAbilityId": "nitro_jam",
+  "passiveDescription": "Nitro Jam: briefly jams the nearest rival's nitro for 4 seconds. 25 second cooldown.",
+  "bio": "Tired laptop-bag engineer. Joins the race from a standup meeting, camera off, nitro on.",
+  "unlockCostCoins": 35000,
+  "shardCost": 30,
+  "isSecretUnlock": false,
+  "prefab": "",
+  "icon": "",
+  "portrait": "",
+  "voiceLine": ""
+}
