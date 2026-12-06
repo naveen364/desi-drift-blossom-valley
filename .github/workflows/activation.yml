@@ -1,0 +1,32 @@
+name: Acquire activation file
+
+# Run ONCE to get the .alf file for Unity Personal license activation.
+# 1. Actions tab -> Acquire activation file -> Run workflow
+# 2. Download the .alf artifact from the completed run
+# 3. Upload it at https://license.unity3d.com/manual -> download the .ulf file
+# 4. Add the .ulf file CONTENTS as the UNITY_LICENSE repo secret
+#    (Settings -> Secrets and variables -> Actions -> New repository secret)
+# Also add UNITY_EMAIL and UNITY_PASSWORD secrets (your Unity ID).
+# After that, this workflow is never needed again.
+on:
+  workflow_dispatch:
+
+jobs:
+  activation:
+    name: Request manual activation file
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Request activation file
+        uses: game-ci/unity-request-activation-file@v2
+        id: getManualLicenseFile
+        with:
+          unityVersion: 2022.3.62f3
+      - name: Expose as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.getManualLicenseFile.outputs.filename }}
+          path: ${{ steps.getManualLicenseFile.outputs.filename }}
+          if-no-files-found: error
+          
