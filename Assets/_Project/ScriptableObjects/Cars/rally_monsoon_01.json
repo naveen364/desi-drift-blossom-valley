@@ -1,0 +1,20 @@
+{
+  "carId": "rally_monsoon_01",
+  "displayName": "Monsoon Rally",
+  "carClass": "C",
+  "description": "Mud-splattered rally car built for wet hairpins, tea-garden dirt and monsoon spray.",
+  "topSpeedKmh": 205,
+  "acceleration": 6.5,
+  "handling": 7.5,
+  "nitroPower": 5.5,
+  "nitroCapacity": 100,
+  "priceCoins": 25000,
+  "priceTokens": 0,
+  "blueprintCost": 15,
+  "unlockLevel": 3,
+  "bodyColorHex": "#2673BF",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
