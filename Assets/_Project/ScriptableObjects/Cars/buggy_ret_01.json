@@ -1,0 +1,20 @@
+{
+  "carId": "buggy_ret_01",
+  "displayName": "Ret Buggy",
+  "carClass": "A",
+  "description": "Desert dune buggy with sand tyres and a roll cage. Jumps further than anything else in the valley.",
+  "topSpeedKmh": 245,
+  "acceleration": 8.0,
+  "handling": 8.5,
+  "nitroPower": 6.5,
+  "nitroCapacity": 110,
+  "priceCoins": 130000,
+  "priceTokens": 20,
+  "blueprintCost": 30,
+  "unlockLevel": 8,
+  "bodyColorHex": "#E6B340",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
