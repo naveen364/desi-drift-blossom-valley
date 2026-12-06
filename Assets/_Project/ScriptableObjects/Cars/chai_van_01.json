@@ -1,0 +1,20 @@
+{
+  "carId": "chai_van_01",
+  "displayName": "Chai Van Express",
+  "carClass": "C",
+  "description": "A roadside chai van that learned to race. Huge nitro tank, kettle whistle for a horn, always delivers.",
+  "topSpeedKmh": 190,
+  "acceleration": 5.0,
+  "handling": 5.5,
+  "nitroPower": 7.0,
+  "nitroCapacity": 140,
+  "priceCoins": 22000,
+  "priceTokens": 0,
+  "blueprintCost": 15,
+  "unlockLevel": 4,
+  "bodyColorHex": "#D9731A",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
