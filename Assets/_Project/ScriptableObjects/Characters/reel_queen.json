@@ -1,0 +1,15 @@
+{
+  "characterId": "reel_queen",
+  "displayName": "Reel Queen",
+  "catchphrase": "Lights, camera, drift!",
+  "passiveAbilityId": "combo_multiplier",
+  "passiveDescription": "Combo Multiplier: all combo score is doubled. Takedowns, drifts and near-misses pay double.",
+  "bio": "Selfie-stick influencer. Films every race, posts every win, and drifts purely for the thumbnail.",
+  "unlockCostCoins": 40000,
+  "shardCost": 30,
+  "isSecretUnlock": false,
+  "prefab": "",
+  "icon": "",
+  "portrait": "",
+  "voiceLine": ""
+}
