@@ -1,0 +1,20 @@
+{
+  "carId": "muscle_dhol_01",
+  "displayName": "Dhol Muscle",
+  "carClass": "B",
+  "description": "Big-boned muscle car with a dhol-drum exhaust note. Brutal in a straight line, dramatic in corners.",
+  "topSpeedKmh": 235,
+  "acceleration": 7.5,
+  "handling": 5.5,
+  "nitroPower": 6.5,
+  "nitroCapacity": 110,
+  "priceCoins": 55000,
+  "priceTokens": 0,
+  "blueprintCost": 20,
+  "unlockLevel": 5,
+  "bodyColorHex": "#BF1A1A",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
