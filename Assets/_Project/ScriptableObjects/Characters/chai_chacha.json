@@ -1,0 +1,15 @@
+{
+  "characterId": "chai_chacha",
+  "displayName": "Chai Chacha",
+  "catchphrase": "Ek chai, phir race jeetenge!",
+  "passiveAbilityId": "chai_break",
+  "passiveDescription": "Chai Break: sipping chai refills a little nitro. Triggers automatically when the tank is low.",
+  "bio": "Roadside tea-seller uncle. Kettle in one hand, steering wheel in the other. Has never lost a race he finished.",
+  "unlockCostCoins": 0,
+  "shardCost": 0,
+  "isSecretUnlock": false,
+  "prefab": "",
+  "icon": "",
+  "portrait": "",
+  "voiceLine": ""
+}
