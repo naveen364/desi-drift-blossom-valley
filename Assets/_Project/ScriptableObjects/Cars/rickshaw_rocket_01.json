@@ -1,0 +1,20 @@
+{
+  "carId": "rickshaw_rocket_01",
+  "displayName": "Tuk-Tuk Rocket",
+  "carClass": "D",
+  "description": "Auto-rickshaw racer with a strapped-on rocket canister and a very optimistic driver. Turns on a coin, wobbles at speed.",
+  "topSpeedKmh": 165,
+  "acceleration": 6.5,
+  "handling": 4.5,
+  "nitroPower": 6.0,
+  "nitroCapacity": 110,
+  "priceCoins": 8000,
+  "priceTokens": 0,
+  "blueprintCost": 10,
+  "unlockLevel": 1,
+  "bodyColorHex": "#F2BF1A",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
