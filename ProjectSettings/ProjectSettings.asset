@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: da0617d21843fd54f852ae8711eb4c51
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: Pandit Games
+  productName: "Desi Drift: Blossom Valley"
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.12156863, g: 0.12156863, b: 0.1254902, a: 1}
+  m_ShowUnitySplashScreen: 1
+  m_ShowUnitySplashLogo: 1
+  m_SplashScreenOverlayOpacity: 1
+  m_SplashScreenAnimation: 1
+  m_SplashScreenLogoStyle: 1
+  m_SplashScreenDrawMode: 0
+  m_SplashScreenBackgroundAnimationZoom: 1
+  m_SplashScreenLogoAnimationZoom: 1
+  m_SplashScreenBackgroundLandscapeAspect: 1
+  m_SplashScreenBackgroundPortraitAspect: 1
+  m_SplashScreenBackgroundLandscapeUvs:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  m_SplashScreenBackgroundPortraitUvs:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  m_SplashScreenLogos: []
+  m_VirtualRealitySplashScreen: {fileID: 0}
+  defaultScreenWidth: 1080
+  defaultScreenHeight: 1920
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_StereoRenderingPath: 0
+  m_ActiveColorSpace: 0
+  unsupportedMSAAFallback: 0
+  m_SpriteBatchMaxVertexCount: 65535
+  m_SpriteBatchVertexThreshold: 300
+  runInBackground: 1
+  usePlayerLog: 1
+  stripEngineCode: 1
+  bundleVersion: 1.0.0
+  preloadedAssets: []
+  applicationIdentifier:
+    Android: com.pandit.desidrift
+    Standalone: com.pandit.desidrift
+    iPhone: com.pandit.desidrift
+  buildNumber:
+    Android: 1.0.0
+    Standalone: 1.0.0
+    iPhone: 1.0.0
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 24
+  AndroidTargetSdkVersion: 34
+  # BEST-EFFORT enums (BuildScript.cs sets these via API at build time):
+  # targetArchitectures Android: 2 = ARM64 only (AndroidArchitecture bitmask)
+  targetArchitectures:
+    Android: 2
+  # scriptingBackend Android: 1 = IL2CPP (ScriptingImplementation)
+  scriptingBackend:
+    Android: 1
+  # apiCompatibilityLevelPerPlatform Android: 3 = .NET Standard 2.0
+  apiCompatibilityLevelPerPlatform:
+    Android: 3
+  # GraphicsDeviceType: 14 = Vulkan, 5 = OpenGLES3 (order = preference)
+  m_BuildTargetGraphicsAPIs:
+    Android:
+    - 14
+    - 5
+  templateDefaultScene: Assets/Scenes/Boot.unity
