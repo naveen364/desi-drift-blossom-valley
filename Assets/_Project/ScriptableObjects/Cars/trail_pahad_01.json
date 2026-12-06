@@ -1,0 +1,20 @@
+{
+  "carId": "trail_pahad_01",
+  "displayName": "Pahad Trailblazer",
+  "carClass": "C",
+  "description": "High-riding off-roader in the Thar style: chunky tyres, snorkel, roof rack and zero fear of potholes.",
+  "topSpeedKmh": 198,
+  "acceleration": 6.0,
+  "handling": 6.0,
+  "nitroPower": 5.0,
+  "nitroCapacity": 100,
+  "priceCoins": 28000,
+  "priceTokens": 0,
+  "blueprintCost": 15,
+  "unlockLevel": 3,
+  "bodyColorHex": "#734D26",
+  "maxUpgradeStars": 5,
+  "prefab": "",
+  "icon": "",
+  "truckArtLivery": ""
+}
